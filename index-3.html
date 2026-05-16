@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bini Makeup App</title>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    
+    body {
+      background: #fff0f5;
+    }
+    
+    /* HEADER */
+    
+    header {
+      background: linear-gradient(to right, #ff1493, #ff69b4);
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+    
+    header h1 {
+      font-size: 42px;
+    }
+    
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+    
+    /* SEARCH */
+    
+    .search-box {
+      text-align: center;
+      margin: 30px;
+    }
+    
+    .search-box input {
+      width: 80%;
+      max-width: 400px;
+      padding: 12px;
+      border: 2px solid #ff69b4;
+      border-radius: 25px;
+      outline: none;
+      font-size: 16px;
+    }
+    
+    /* PRODUCTS */
+    
+    .products {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px;
+    }
+    
+    .card {
+      background: white;
+      width: 250px;
+      border-radius: 20px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      transition: 0.3s;
+    }
+    
+    .card:hover {
+      transform: scale(1.05);
+    }
+    
+    .makeup-icon {
+      font-size: 50px;
+      margin-bottom: 15px;
+    }
+    
+    .card h2 {
+      color: #ff1493;
+      margin-bottom: 10px;
+    }
+    
+    .price {
+      color: #ff1493;
+      font-size: 22px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    
+    button {
+      background: #ff1493;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    
+    button:hover {
+      background: #e60073;
+    }
+    
+    /* CONTACT */
+    
+    .contact {
+      background: #ff69b4;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 40px;
+    }
+    
+    .contact h2 {
+      margin-bottom: 15px;
+    }
+    
+    .contact p {
+      margin: 8px 0;
+    }
+    
+    /* FOOTER */
+    
+    footer {
+      background: #ff1493;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <header>
+    <h1>Bini Makeup App</h1>
+    <p>Beauty & Makeup Store 💄</p>
+  </header>
+  
+  <div class="search-box">
+    <input type="text" placeholder="Search Makeup Products...">
+  </div>
+  
+  <section class="products">
+    
+    <div class="card">
+      <div class="makeup-icon">💄</div>
+      <h2>Lipstick</h2>
+      <p>Matte long lasting lipstick.</p>
+      <div class="price">₹299</div>
+      <button>Buy Now</button>
+    </div>
+    
+    <div class="card">
+      <div class="makeup-icon">✨</div>
+      <h2>Foundation</h2>
+      <p>HD smooth finish foundation.</p>
+      <div class="price">₹599</div>
+      <button>Buy Now</button>
+    </div>
+    
+    <div class="card">
+      <div class="makeup-icon">🌸</div>
+      <h2>Compact Powder</h2>
+      <p>Glow and soft face finish.</p>
+      <div class="price">₹399</div>
+      <button>Buy Now</button>
+    </div>
+    
+    <div class="card">
+      <div class="makeup-icon">💅</div>
+      <h2>Nail Polish</h2>
+      <p>Stylish glossy nail colors.</p>
+      <div class="price">₹199</div>
+      <button>Buy Now</button>
+    </div>
+    
+    <div class="card">
+      <div class="makeup-icon">👁️</div>
+      <h2>Eye Shadow</h2>
+      <p>Beautiful colorful eye shades.</p>
+      <div class="price">₹499</div>
+      <button>Buy Now</button>
+    </div>
+    
+    <div class="card">
+      <div class="makeup-icon">🌷</div>
+      <h2>Perfume</h2>
+      <p>Luxury fragrance collection.</p>
+      <div class="price">₹799</div>
+      <button>Buy Now</button>
+    </div>
+    
+  </section>
+  
+  <section class="contact">
+    
+    <h2>Contact Us</h2>
+    
+    <p><strong>Shop:</strong> Bini Makeup Shop</p>
+    <p><strong>Place:</strong> Siliguri</p>
+    <p><strong>Phone:</strong> 9932828449</p>
+    <p><strong>Email:</strong> binupaswan44@gmail.com</p>
+    
+  </section>
+  
+  <footer>
+    <p>© 2026 Bini Makeup App | All Rights Reserved</p>
+  </footer>
+  
+</body>
+
+</html>
